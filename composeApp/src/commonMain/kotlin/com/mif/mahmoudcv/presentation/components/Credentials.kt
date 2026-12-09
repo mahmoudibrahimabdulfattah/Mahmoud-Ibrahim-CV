@@ -63,6 +63,9 @@ import mahmoudibrahimcv.composeapp.generated.resources.ic_linkedin
 import mahmoudibrahimcv.composeapp.generated.resources.ic_open_external
 import mahmoudibrahimcv.composeapp.generated.resources.logo_must
 import mahmoudibrahimcv.composeapp.generated.resources.logo_telecom_egypt
+import mahmoudibrahimcv.composeapp.generated.resources.logo_iti
+import mahmoudibrahimcv.composeapp.generated.resources.logo_udemy
+import mahmoudibrahimcv.composeapp.generated.resources.logo_udacity
 import org.jetbrains.compose.resources.painterResource
 
 @Composable
@@ -181,9 +184,16 @@ private fun CertificateRow(cert: Certificate, onOpen: () -> Unit) {
 @Composable
 private fun IssuerBadge(issuer: String) {
     // Issuers with a real logo show it on the same white tile as the company logos.
-    if (issuer == "Telecom Egypt") {
+    val logo = when (issuer) {
+        "Telecom Egypt" -> Res.drawable.logo_telecom_egypt
+        "Udacity" -> Res.drawable.logo_udacity
+        "Udemy" -> Res.drawable.logo_udemy
+        "ITI" -> Res.drawable.logo_iti
+        else -> null
+    }
+    if (logo != null) {
         Image(
-            painterResource(Res.drawable.logo_telecom_egypt), null,
+            painterResource(logo), null,
             contentScale = ContentScale.Fit,
             modifier = Modifier.size(36.dp).clip(RoundedCornerShape(9.dp)).background(Color.White).padding(3.dp)
         )
@@ -191,9 +201,6 @@ private fun IssuerBadge(issuer: String) {
     }
     val (color, initials) = when (issuer) {
         "LinkedIn" -> Color(0xFF0A66C2) to null
-        "Udacity" -> Color(0xFF02B3E4) to "U"
-        "Udemy" -> Color(0xFFA435F0) to "Ud"
-        "ITI" -> Color(0xFFB4282E) to "ITI"
         else -> Color(0xFF475467) to issuer.filter { it.isUpperCase() }.take(2)
     }
     Box(Modifier.size(36.dp).clip(RoundedCornerShape(9.dp)).background(color), contentAlignment = Alignment.Center) {
