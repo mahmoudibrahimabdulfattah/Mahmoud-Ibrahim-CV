@@ -3,47 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahmoud Khalil - CV</title>
+    <title>Mahmoud I. Khalil | CV</title>
     <link type="text/css" rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <meta name="description" content="Mahmoud I. Khalil - Senior Mobile Engineer (Android &amp; iOS) CV">
-    <meta name="theme-color" content="#0F766E">
+    <meta name="description" content="Mahmoud I. Khalil, Senior Mobile Engineer (Android, iOS, KMP). CV app built with Compose Multiplatform.">
+    <meta name="theme-color" content="#0B1220">
 </head>
 <body>
-    <div id="splash-screen" class="splash-screen">
-        <div class="splash-content">
-            <div class="logo">
-                <span class="letter-m">M</span>
-                <span class="accent-dot"></span>
-            </div>
-            <div class="name-container">
-                <span class="first-name">Mahmoud</span>
-                <span class="last-name">Khalil</span>
-            </div>
-        </div>
-    </div>
-    <div id="loading-spinner" class="loading-spinner" style="display: none;">
-        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 50 50" role="presentation">
-            <circle cx="25" cy="25" r="20" stroke="#0F766E" stroke-width="4" fill="none" opacity="0.3"/>
-            <circle cx="25" cy="25" r="20" stroke="#14B8A6" stroke-width="4" fill="none" stroke-linecap="round"
-                    stroke-dasharray="90 125">
-                <animateTransform attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="1s"
-                                  repeatCount="indefinite"/>
-            </circle>
+    <!-- Same MK badge and canvas as the Android and iOS launch screens. Compose replaces the body once the app starts. -->
+    <div class="splash-screen" role="status" aria-label="Loading">
+        <svg class="splash-badge" viewBox="76.5 76.5 135 135" aria-hidden="true">
+            <path fill="#155EEF" d="M103.5,76.5 H184.5 A27,27 0 0,1 211.5,103.5 V184.5 A27,27 0 0,1 184.5,211.5 H103.5 A27,27 0 0,1 76.5,184.5 V103.5 A27,27 0 0,1 103.5,76.5 Z"/>
+            <path fill="#FFFFFF" d="M93.726,170.379 L93.726,118.215 L108.63,118.215 L125.397,142.434 L142.164,118.215 L157.068,118.215 L157.068,170.379 L142.164,170.379 L142.164,140.571 L125.397,164.79 L108.63,140.571 L108.63,170.379 L93.726,170.379 Z"/>
+            <path fill="#FFFFFF" d="M145.89,118.215 L160.794,118.215 L160.794,136.845 L179.424,118.215 L198.054,118.215 L171.972,144.297 L198.054,170.379 L177.561,170.379 L160.794,153.612 L160.794,170.379 L145.89,170.379 L145.89,118.215 Z"/>
         </svg>
+        <span class="splash-progress" aria-hidden="true"></span>
     </div>
-    <script>
-        setTimeout(function() {
-            // The app may remove these before the timer fires.
-            var splash = document.getElementById('splash-screen');
-            var spinner = document.getElementById('loading-spinner');
-            if (splash) splash.style.opacity = '0';
-            if (spinner) spinner.style.display = 'flex';
-            setTimeout(function() {
-                if (splash) splash.style.display = 'none';
-            }, 500);
-        }, 1500);
-    </script>
     <script type="application/javascript" src="composeApp.js"></script>
 </body>
 </html>
