@@ -95,11 +95,15 @@ compose.desktop {
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.mif.mahmoudcv"
+            // Shown in Finder, the Dock and the menu bar.
+            packageName = "Mahmoud Khalil CV"
             packageVersion = "1.0.0"
 
             // The MK badge, so the Dock, taskbar and installers match the mobile launcher icon.
-            macOS { iconFile.set(project.file("desktopIcons/mk.icns")) }
+            macOS {
+                iconFile.set(project.file("desktopIcons/mk.icns"))
+                bundleID = "com.mif.mahmoudcv"
+            }
             windows { iconFile.set(project.file("desktopIcons/mk.ico")) }
             linux { iconFile.set(project.file("desktopIcons/mk.png")) }
         }
