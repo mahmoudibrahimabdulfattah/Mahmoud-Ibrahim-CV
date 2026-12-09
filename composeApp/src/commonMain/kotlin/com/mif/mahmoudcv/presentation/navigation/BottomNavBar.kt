@@ -31,6 +31,9 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import org.jetbrains.compose.resources.painterResource
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.clickable
 import mahmoudibrahimcv.composeapp.generated.resources.mk_badge
 import mahmoudibrahimcv.composeapp.generated.resources.Res
 import androidx.compose.foundation.Image
@@ -161,8 +164,12 @@ fun AppNavigationRail(
             // Same MK badge as the launch screens.
             Image(
                 painter = painterResource(Res.drawable.mk_badge),
-                contentDescription = "Mahmoud I. Khalil",
-                modifier = Modifier.padding(vertical = 20.dp).size(40.dp)
+                contentDescription = "Mahmoud I. Khalil, home",
+                modifier = Modifier
+                    .padding(vertical = 20.dp)
+                    .size(40.dp)
+                    .clip(RoundedCornerShape(8.dp))
+                    .clickable(role = Role.Button) { navController.goHome() }
             )
         }
     ) {
@@ -181,6 +188,13 @@ fun AppNavigationRail(
                 label = { Text(localizedTitle, maxLines = 1) }
             )
         }
+    }
+}
+
+/** Like the website's logo: back to Work at the top, with other tabs reset. */
+private fun NavController.goHome() {
+    navigate(Screen.Work.route) {
+        popUpTo(graph.id) { inclusive = true }
     }
 }
 
