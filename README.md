@@ -2,9 +2,14 @@
 
 A CV app built with one Kotlin codebase and Compose Multiplatform UI for Android, iOS, desktop and web.
 
-[<img src="docs/media/poster.jpg" width="960" alt="Watch the 1-minute tour of Mahmoud I. Khalil's CV app" />](docs/media/promo-en.mp4)
+https://github.com/user-attachments/assets/ccdb5fb8-56a4-4e0d-ad56-6c3c337f6055
 
-Watch the tour: [English](docs/media/promo-en.mp4) · [العربية](docs/media/promo-ar.mp4)
+<details>
+<summary>Arabic version</summary>
+
+https://github.com/user-attachments/assets/a7c919ac-562c-4e9f-a33d-c030bc1d3f17
+
+</details>
 
 ## Screenshots
 
