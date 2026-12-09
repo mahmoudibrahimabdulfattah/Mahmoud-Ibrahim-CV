@@ -34,10 +34,13 @@
     </div>
     <script>
         setTimeout(function() {
-            document.getElementById('splash-screen').style.opacity = '0';
-            document.getElementById('loading-spinner').style.display = 'flex';
+            // The app may remove these before the timer fires.
+            var splash = document.getElementById('splash-screen');
+            var spinner = document.getElementById('loading-spinner');
+            if (splash) splash.style.opacity = '0';
+            if (spinner) spinner.style.display = 'flex';
             setTimeout(function() {
-                document.getElementById('splash-screen').style.display = 'none';
+                if (splash) splash.style.display = 'none';
             }, 500);
         }, 1500);
     </script>
