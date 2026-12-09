@@ -1,67 +1,41 @@
 package com.mif.mahmoudcv.presentation.navigation
 
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Code
-import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.Rocket
-import androidx.compose.material.icons.filled.School
-import androidx.compose.material.icons.filled.Work
-import androidx.compose.material.icons.outlined.Code
-import androidx.compose.material.icons.outlined.Person
-import androidx.compose.material.icons.outlined.Rocket
-import androidx.compose.material.icons.outlined.School
-import androidx.compose.material.icons.outlined.Work
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.vector.ImageVector
 import com.mif.mahmoudcv.data.Strings
+import mahmoudibrahimcv.composeapp.generated.resources.Res
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_about
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_about_selected
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_experience
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_experience_selected
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_skills
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_skills_selected
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_work
+import mahmoudibrahimcv.composeapp.generated.resources.ic_nav_work_selected
+import org.jetbrains.compose.resources.DrawableResource
 
-sealed class Screen(
+/** The four top-level tabs. Each answers one hiring question. */
+enum class Screen(
     val route: String,
-    val selectedIcon: ImageVector,
-    val unselectedIcon: ImageVector
+    val icon: DrawableResource,
+    val selectedIcon: DrawableResource
 ) {
-    data object About : Screen(
-        route = "about",
-        selectedIcon = Icons.Filled.Person,
-        unselectedIcon = Icons.Outlined.Person
-    )
+    Work("work", Res.drawable.ic_nav_work, Res.drawable.ic_nav_work_selected),
+    Experience("experience", Res.drawable.ic_nav_experience, Res.drawable.ic_nav_experience_selected),
+    Skills("skills", Res.drawable.ic_nav_skills, Res.drawable.ic_nav_skills_selected),
+    About("about", Res.drawable.ic_nav_about, Res.drawable.ic_nav_about_selected);
 
-    data object Experience : Screen(
-        route = "experience",
-        selectedIcon = Icons.Filled.Work,
-        unselectedIcon = Icons.Outlined.Work
-    )
-
-    data object Skills : Screen(
-        route = "skills",
-        selectedIcon = Icons.Filled.Code,
-        unselectedIcon = Icons.Outlined.Code
-    )
-
-    data object Projects : Screen(
-        route = "projects",
-        selectedIcon = Icons.Filled.Rocket,
-        unselectedIcon = Icons.Outlined.Rocket
-    )
-
-    data object Education : Screen(
-        route = "education",
-        selectedIcon = Icons.Filled.School,
-        unselectedIcon = Icons.Outlined.School
-    )
-
-    companion object {
-        val bottomNavItems: List<Screen> = listOf(About, Projects, Experience, Skills, Education)
+    @Composable
+    fun title(): String = when (this) {
+        Work -> Strings.navWork()
+        Experience -> Strings.navExperience()
+        Skills -> Strings.navSkills()
+        About -> Strings.navAbout()
     }
 }
 
-@Composable
-fun Screen.getLocalizedTitle(): String {
-    return when (this) {
-        Screen.About -> Strings.navAbout()
-        Screen.Experience -> Strings.navExperience()
-        Screen.Skills -> Strings.navSkills()
-        Screen.Projects -> Strings.navProjects()
-        Screen.Education -> Strings.navEducation()
-    }
+/** A product story sits one level below Work and hides the tab bar. */
+object StoryRoute {
+    const val ARG: String = "productId"
+    const val PATTERN: String = "story/{$ARG}"
+    fun of(productId: Int): String = "story/$productId"
 }

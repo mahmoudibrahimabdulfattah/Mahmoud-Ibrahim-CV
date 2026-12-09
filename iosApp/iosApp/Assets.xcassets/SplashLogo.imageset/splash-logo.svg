@@ -1,9 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <!-- Shared product-blue mark -->
-  <circle cx="100" cy="100" r="100" fill="#155EEF"/>
-  <!-- M Letter - White -->
-  <path fill="#FFFFFF" d="M63 70 L63 130 L74 130 L74 90 L89 115 L100 115 L115 90 L115 130 L126 130 L126 70 L115 70 L94.5 105 L74 70 Z"/>
-  <!-- Signature dot -->
-  <circle cx="137" cy="122" r="8" fill="#84ADFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#155EEF"/>
+  <path fill="#FFFFFF" d="M12.76,69.54 L12.76,30.9 L23.8,30.9 L36.22,48.84 L48.64,30.9 L59.68,30.9 L59.68,69.54 L48.64,69.54 L48.64,47.46 L36.22,65.4 L23.8,47.46 L23.8,69.54 L12.76,69.54 Z"/>
+  <path fill="#FFFFFF" d="M51.4,30.9 L62.44,30.9 L62.44,44.7 L76.24,30.9 L90.04,30.9 L70.72,50.22 L90.04,69.54 L74.86,69.54 L62.44,57.12 L62.44,69.54 L51.4,69.54 L51.4,30.9 Z"/>
 </svg>

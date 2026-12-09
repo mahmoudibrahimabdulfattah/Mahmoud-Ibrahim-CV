@@ -16,7 +16,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.compose.runtime.getValue
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.mif.mahmoudcv.presentation.navigation.StoryRoute
 import com.mif.mahmoudcv.presentation.navigation.AppNavigationRail
 import com.mif.mahmoudcv.presentation.navigation.BottomNavBar
 import com.mif.mahmoudcv.presentation.navigation.NavGraph
@@ -24,6 +27,9 @@ import com.mif.mahmoudcv.presentation.navigation.NavGraph
 @Composable
 fun MainScreen() {
     val navController = rememberNavController()
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    // A product story is a full screen of its own: Back is the only way out.
+    val showTabs: Boolean = backStackEntry?.destination?.route != StoryRoute.PATTERN
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val useNavigationRail = maxWidth >= 840.dp
 
@@ -31,7 +37,7 @@ fun MainScreen() {
             containerColor = MaterialTheme.colorScheme.background,
             contentWindowInsets = WindowInsets.systemBars,
             bottomBar = {
-                if (!useNavigationRail) {
+                if (showTabs && !useNavigationRail) {
                     BottomNavBar(navController = navController)
                 }
             }
@@ -41,7 +47,7 @@ fun MainScreen() {
                     .fillMaxSize()
                     .padding(paddingValues)
             ) {
-                if (useNavigationRail) {
+                if (showTabs && useNavigationRail) {
                     AppNavigationRail(
                         navController = navController,
                         modifier = Modifier.fillMaxHeight()

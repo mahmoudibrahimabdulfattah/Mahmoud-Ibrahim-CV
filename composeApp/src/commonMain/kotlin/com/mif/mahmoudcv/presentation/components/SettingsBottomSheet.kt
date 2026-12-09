@@ -21,7 +21,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.LightMode
-import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -44,6 +43,9 @@ import com.mif.mahmoudcv.data.AppLanguage
 import com.mif.mahmoudcv.data.LocalSettingsManager
 import com.mif.mahmoudcv.data.Strings
 import com.mif.mahmoudcv.theme.AppColors
+import mahmoudibrahimcv.composeapp.generated.resources.Res
+import mahmoudibrahimcv.composeapp.generated.resources.ic_settings
+import org.jetbrains.compose.resources.painterResource
 
 @Composable
 fun SettingsButton(
@@ -61,7 +63,7 @@ fun SettingsButton(
             modifier = Modifier.fillMaxSize()
         ) {
             Icon(
-                imageVector = Icons.Default.Settings,
+                painter = painterResource(Res.drawable.ic_settings),
                 contentDescription = Strings.settings(),
                 tint = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.size(22.dp)

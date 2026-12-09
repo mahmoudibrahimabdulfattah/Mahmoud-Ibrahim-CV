@@ -32,7 +32,7 @@ fun App() {
         LocalSettingsManager provides settingsManager,
         LocalLayoutDirection provides layoutDirection
     ) {
-        MahmoudIbrahimTheme(darkTheme = settingsManager.isDarkTheme) {
+        MahmoudIbrahimTheme(darkTheme = settingsManager.isDarkTheme, arabic = settingsManager.isArabic()) {
             MainScreen()
         }
     }
