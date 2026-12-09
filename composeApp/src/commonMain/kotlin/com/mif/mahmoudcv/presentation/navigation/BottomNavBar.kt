@@ -31,6 +31,9 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import org.jetbrains.compose.resources.painterResource
+import mahmoudibrahimcv.composeapp.generated.resources.mk_badge
+import mahmoudibrahimcv.composeapp.generated.resources.Res
+import androidx.compose.foundation.Image
 import com.mif.mahmoudcv.theme.AppColors
 import com.mif.mahmoudcv.util.AppPlatform
 import com.mif.mahmoudcv.util.currentPlatform
@@ -155,12 +158,11 @@ fun AppNavigationRail(
         modifier = modifier,
         containerColor = MaterialTheme.colorScheme.surface,
         header = {
-            Text(
-                text = "MK",
-                color = AppColors.signal,
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.ExtraBold,
-                modifier = Modifier.padding(vertical = 20.dp)
+            // Same MK badge as the launch screens.
+            Image(
+                painter = painterResource(Res.drawable.mk_badge),
+                contentDescription = "Mahmoud I. Khalil",
+                modifier = Modifier.padding(vertical = 20.dp).size(40.dp)
             )
         }
     ) {

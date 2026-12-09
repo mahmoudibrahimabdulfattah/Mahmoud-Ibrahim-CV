@@ -97,6 +97,11 @@ compose.desktop {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "com.mif.mahmoudcv"
             packageVersion = "1.0.0"
+
+            // The MK badge, so the Dock, taskbar and installers match the mobile launcher icon.
+            macOS { iconFile.set(project.file("desktopIcons/mk.icns")) }
+            windows { iconFile.set(project.file("desktopIcons/mk.ico")) }
+            linux { iconFile.set(project.file("desktopIcons/mk.png")) }
         }
     }
 }
