@@ -79,6 +79,7 @@ object AppColors {
 @Composable
 fun MahmoudIbrahimTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
+    arabic: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
@@ -94,7 +95,7 @@ fun MahmoudIbrahimTheme(
     ) {
         MaterialTheme(
             colorScheme = colorScheme,
-            typography = Typography,
+            typography = Typography.withFamily(if (arabic) plexArabicFamily() else manropeFamily()),
             content = content
         )
     }

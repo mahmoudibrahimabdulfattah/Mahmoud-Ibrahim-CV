@@ -2,921 +2,271 @@ package com.mif.mahmoudcv.data
 
 import androidx.compose.runtime.Composable
 
+/**
+ * Every user-facing string, English and Arabic side by side. Copy matches the website's
+ * tone; digits stay Latin in both languages, as on the site, the CV and the README.
+ */
 object Strings {
 
-    @Composable
-    fun yearsExperience(years: Int): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "$years+ سنوات خبرة"
-        } else {
-            "$years+ Years Experience"
-        }
-    }
-
-    @Composable
-    fun profileBio(years: Int): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "مهندس برمجيات أول لتطبيقات الجوال بخبرة تزيد عن $years سنوات في بناء تطبيقات الجوال الأصلية — Android باستخدام Kotlin و Jetpack\u00A0Compose، و iOS باستخدام Swift و SwiftUI. أقود مشاريع تطوير الجوال وأتعاون مع فرق متعددة التخصصات وأسلم تطبيقات عالية الأداء وقابلة للتوسع يستخدمها ملايين المستخدمين."
-        } else {
-            "Senior Mobile Engineer with $years+ years of experience building native mobile applications — Android with Kotlin & Jetpack Compose, and iOS with Swift & SwiftUI. Skilled in leading mobile development projects, collaborating with cross-functional teams, and delivering high-performance, scalable applications used by millions of users."
-        }
-    }
-
-    @Composable
-    fun marketingHeadline(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أبني تطبيقات جوال بأداء يعتمد عليه."
-        } else {
-            "I build production-ready mobile apps."
-        }
-    }
-
-    @Composable
-    fun marketingPromise(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أحول تصميمات Figma وواجهات API إلى تطبيقات آمنة وقابلة للتوسع وجاهزة للإطلاق على Android و iOS أو باستخدام Kotlin\u00A0Multiplatform."
-        } else {
-            "Give me your Figma designs and APIs, and I'll turn them into scalable, secure, production-ready apps for Android, iOS, or Kotlin Multiplatform."
-        }
-    }
-
-    @Composable
-    fun aboutHeading(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "مهندس تطبيقات يرى ما هو أبعد من الشاشة."
-        } else {
-            "A mobile engineer who works beyond the screen."
-        }
-    }
-
-    @Composable
-    fun aboutBody(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أتعاون مع فرق المنتج والتصميم و backend وضمان الجودة لتحويل المتطلبات إلى إصدارات موثوقة، لا إلى واجهات مكتملة فقط. تشمل خبرتي منتجات استهلاكية يستخدمها الملايين، وأدوات مؤسسية، وقواعد Kotlin مشتركة عبر المنصات."
-        } else {
-            "I collaborate with product, design, backend, and QA teams to turn requirements into reliable releases, not just finished UI tickets. My work spans consumer products used by millions, enterprise tools, and shared Kotlin codebases across platforms."
-        }
-    }
-
-    @Composable
-    fun processHeading(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "من المتطلبات إلى الإطلاق"
-        } else {
-            "From handoff to launch"
-        }
-    }
-
-    @Composable
-    fun processLede(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "مسار تسليم واضح للعميل، تدعمه قرارات هندسية بخبرة عملية."
-        } else {
-            "A straightforward delivery path for clients, backed by senior engineering decisions."
-        }
-    }
-
-    @Composable
-    fun processStep1Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "شارك تفاصيل المنتج"
-        } else {
-            "Share the product"
-        }
-    }
-
-    @Composable
-    fun processStep1Body(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "الأهداف والمتطلبات والتصميمات وواجهات API."
-        } else {
-            "Share your goals, requirements, designs, and APIs."
-        }
-    }
-
-    @Composable
-    fun processStep2Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أبني التطبيق المناسب"
-        } else {
-            "Build the right app"
-        }
-    }
-
-    @Composable
-    fun processStep2Body(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "بنية صحيحة وتنفيذ واضح وتقدم يمكن متابعته."
-        } else {
-            "Architecture, implementation, and clear progress."
-        }
-    }
-
-    @Composable
-    fun processStep3Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "استعد للإطلاق"
-        } else {
-            "Prepare to ship"
-        }
-    }
-
-    @Composable
-    fun processStep3Body(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "جودة وأداء وإصدار وتسليم منظم."
-        } else {
-            "Quality, performance, release, and handover."
-        }
-    }
-
-    @Composable
-    fun closingContactTitle(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "لديك مشروع تطبيق؟"
-        } else {
-            "Have a mobile project in mind?"
-        }
-    }
-
-    @Composable
-    fun closingContactBody(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أرسل التصميمات أو واجهات API أو تفاصيل المنتج الحالي، وسأوضح لك كيف أبني الحل المناسب."
-        } else {
-            "Send the designs, APIs, or current product context. I'll tell you how I'd approach the build."
-        }
-    }
-
-    @Composable
-    fun proofYears(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "خبرة عملية احترافية" else "Professional experience"
-    }
-
-    @Composable
-    fun proofPlatforms(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "تسليم عبر المنصات" else "Cross-platform delivery"
-    }
-
-    @Composable
-    fun proofDownloads(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "WeightWatchers على Store" else "WeightWatchers on Store"
-    }
-
-    @Composable
-    fun proofApps(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "وصلت إلى الإنتاج" else "Shipped to production"
-    }
-
-    @Composable
-    fun downloadCv(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تحميل السيرة الذاتية"
-        } else {
-            "Download CV"
-        }
-    }
-
-    // Profile
-    @Composable
-    fun profileFirstName(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "محمود" else "Mahmoud"
-    }
-
-    @Composable
-    fun profileLastName(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "خليل" else "I. Khalil"
-    }
-
-    @Composable
-    fun profileTitle(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مهندس برمجيات أول لتطبيقات الجوال — Android\u00A0·\u00A0iOS\u00A0·\u00A0KMP" else "Senior Mobile Engineer — Android · iOS · KMP"
-    }
-
-    @Composable
-    fun profileLocation(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "القاهرة، مصر" else "Cairo, Egypt"
-    }
-
-    // Languages
-    @Composable
-    fun langArabic(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "العربية" else "Arabic"
-    }
-
-    @Composable
-    fun langEnglish(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الانجليزية" else "English"
-    }
-
-    @Composable
-    fun levelNative(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "اللغة الأم" else "Native"
-    }
-
-    @Composable
-    fun levelProfessional(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مستوى احترافي" else "Professional"
-    }
-
-    // Experience titles
-    @Composable
-    fun exp0Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مهندس برمجيات أول لتطبيقات Android و iOS" else "Senior Mobile Engineer (Android & iOS)"
-    }
-
-    @Composable
-    fun exp0Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "انتقلت إلى فريق iOS في مايو 2026 بعد ست سنوات في Android، وأبني ميزات أصلية باستخدام Swift و SwiftUI."
-        } else {
-            "Moved to the iOS team in May 2026 after six years of Android work; build native iOS features in Swift and SwiftUI."
-        }
-    }
-
-    @Composable
-    fun exp0Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أسلم ميزات على المنصتين باستخدام Android (Kotlin, Jetpack\u00A0Compose) و iOS (Swift, SwiftUI)."
-        } else {
-            "Ship features on both platforms: Kotlin and Jetpack Compose on Android, Swift and SwiftUI on iOS."
-        }
-    }
-
-    @Composable
-    fun exp0Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أحافظ على اتساق البنية بين قاعدتي الكود باستخدام Clean\u00A0Architecture و MVVM/MVI."
-        } else {
-            "Keep architecture consistent across both codebases with Clean Architecture and MVVM/MVI."
-        }
-    }
-
-    @Composable
-    fun exp0Resp4(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أنسق مع فرق المنتج و backend وضمان الجودة لتوحيد الميزات والإصدارات على Android و iOS."
-        } else {
-            "Coordinate with product, backend, and QA to align features and releases across Android and iOS."
-        }
-    }
-
-    @Composable
-    fun exp1Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مهندس Android أول" else "Senior Android Engineer"
-    }
-
-    @Composable
-    fun exp2Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مهندس Android أول — دوام جزئي" else "Senior Android Engineer (Part-time)"
-    }
-
-    @Composable
-    fun exp1Location(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "عن بعد · نيويورك، الولايات المتحدة" else "Remote · New York, USA"
-    }
-
-    @Composable
-    fun exp1End(): String {
-        return "05/2026"
-    }
-
-    @Composable
-    fun exp1Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "طورت وحافظت على تطبيق WeightWatchers الرسمي، وهو منتج استهلاكي يتجاوز 10M+ تنزيل ويستخدمه الملايين حول العالم."
-        } else {
-            "Built and maintained the official WeightWatchers app, a consumer product with 10M+ downloads used by millions worldwide."
-        }
-    }
-
-    @Composable
-    fun exp1Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أطلقت ميزات ومسارات واجهة جديدة باستخدام Kotlin و Jetpack\u00A0Compose لتجربة تتبع الطعام والنشاط."
-        } else {
-            "Shipped new features and UI flows in Kotlin and Jetpack Compose for the food and activity tracking experience."
-        }
-    }
-
-    @Composable
-    fun exp1Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تعاونت مع فرق المنتج والتصميم و backend على خدمات تتبع قابلة للتوسع."
-        } else {
-            "Collaborated with product, design, and backend teams on scalable food and activity tracking."
-        }
-    }
-
-    @Composable
-    fun exp1Resp4(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "عملت ضمن Clean\u00A0Architecture و MVI/MVVM، وأضفت اختبارات وحدات وواجهات ساهمت في خفض معدل الأعطال."
-        } else {
-            "Worked within Clean Architecture and MVI/MVVM, adding unit and UI tests that brought the crash rate down."
-        }
-    }
-
-    @Composable
-    fun exp2Location(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "عن بعد · دبي، الإمارات" else "Remote · Dubai, UAE"
-    }
-
-    @Composable
-    fun exp2Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "صممت بنية SGS\u00A0Super\u00A0App ودمجت ميزات ذكاء اصطناعي محادثية عبر Labiba\u00A0SDK."
-        } else {
-            "Architected the SGS Super App and integrated conversational AI features through the Labiba SDK."
-        }
-    }
-
-    @Composable
-    fun exp2Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "قدت تحسينات الأداء ودمج مكتبات خارجية في عدة تطبيقات Android."
-        } else {
-            "Led performance optimizations and third-party SDK integrations across multiple Android apps."
-        }
-    }
-
-    @Composable
-    fun exp2Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "طبقت Clean\u00A0Architecture متعددة الوحدات باستخدام Kotlin\u00A0Flow، مما خفض تكرار الأخطاء بنسبة 25%."
-        } else {
-            "Applied multi-module Clean Architecture with Kotlin Flow, reducing bug recurrence by 25%."
-        }
-    }
-
-    @Composable
-    fun exp3Location(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "القرية الذكية" else "Smart Village, Egypt"
-    }
-
-    @Composable
-    fun exp3End(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "حتى الآن" else "Present"
-    }
-
-    @Composable
-    fun exp3Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "قدت تطوير أكثر من 5 تطبيقات Android داخلية تخدم أكثر من 2,000 موظف في العمليات الميدانية والموارد البشرية."
-        } else {
-            "Led development of 5+ internal Android apps serving 2,000+ employees across field operations and HR."
-        }
-    }
-
-    @Composable
-    fun exp3Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تعاونت مع فرق المنتج و backend وضمان الجودة، مع الحفاظ على إكمال أكثر من 95% من كل sprint."
-        } else {
-            "Collaborated with cross-functional teams across product, backend, and QA, maintaining 95%+ sprint completion."
-        }
-    }
-
-    @Composable
-    fun exp3Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "صممت Clean\u00A0Architecture متعددة الوحدات وقابلة للتوسع، مما أتاح تسليم الميزات أسرع بنسبة 30%."
-        } else {
-            "Architected scalable multi-module Clean Architecture, enabling 30% faster feature delivery."
-        }
-    }
-
-    @Composable
-    fun exp3Resp4(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "رفعت تغطية الاختبارات وخفضت جهد الاختبار اليدوي بنسبة 25%."
-        } else {
-            "Increased test coverage and reduced manual testing effort by 25%."
-        }
-    }
-
-    @Composable
-    fun exp4Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مهندس Android" else "Android Engineer"
-    }
-
-    @Composable
-    fun exp4Location(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مدينة نصر" else "Nasr City, Egypt"
-    }
-
-    @Composable
-    fun exp4Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "أطلقت أكثر من 3 تطبيقات Android من الفكرة إلى الإنتاج."
-        } else {
-            "Shipped 3+ Android apps from concept to production."
-        }
-    }
-
-    @Composable
-    fun exp4Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "توليت تطبيق Smart\u00A0Sales من البداية إلى النهاية، وعالجت أخطاء حرجة وحسنت رضا المستخدمين."
-        } else {
-            "Owned the Smart Sales app end to end, resolving critical bugs and improving user satisfaction."
-        }
-    }
-
-    @Composable
-    fun exp4Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "ربطت التطبيقات بأنظمة SAP عبر C#\u00A0WCF لمزامنة البيانات لحظيا بين المنصات."
-        } else {
-            "Integrated apps with SAP systems through C# WCF for real-time cross-platform data sync."
-        }
-    }
-
-    @Composable
-    fun exp5Title(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "متدرب مطور Android" else "Android Developer Intern"
-    }
-
-    @Composable
-    fun exp5Resp1(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تطوير تطبيق WE\u00A0Home (My\u00A0WE) باستخدام Java و Android\u00A0SDK و Retrofit2 و Material\u00A0Design."
-        } else {
-            "Developed WE Home (My WE) application using Java, Android SDK, Retrofit2, and Material Design."
-        }
-    }
-
-    @Composable
-    fun exp5Resp2(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "إعادة بناء تطبيق 3AL-MASHY باستخدام Java و SQLite و list\u00A0view و Google\u00A0Maps."
-        } else {
-            "Re-Built 3AL-MASHY application using Java, SQLite, list view, and Google Maps."
-        }
-    }
-
-    @Composable
-    fun exp5Resp3(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "القدرة على العمل مع REST\u00A0APIs وخدمات Google (Google\u00A0Maps و Firebase)."
-        } else {
-            "Able to work with REST APIs and Google Services (Google Maps & Firebase)."
-        }
-    }
-
-    @Composable
-    fun exp5Resp4(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "بناء 3 تطبيقات Android خلال فترة التدريب."
-        } else {
-            "Built 3 Android apps during the internship."
-        }
-    }
-
-    // Skill Categories
-    @Composable
-    fun skillCatLanguages(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "اللغات والأطر البرمجية" else "Languages & Frameworks"
-    }
-
-    @Composable
-    fun skillCatArchitecture(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الهندسة المعمارية والأنماط" else "Architecture & Patterns"
-    }
-
-    @Composable
-    fun skillCatTools(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الأدوات والمكتبات" else "Tools & Libraries"
-    }
-
-    @Composable
-    fun skillCatDevops(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "DevOps والاختبار" else "DevOps & Testing"
-    }
-
-    @Composable
-    fun skillCatCloud(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "السحابة والتكاملات" else "Cloud & Integrations"
-    }
-
-    @Composable
-    fun skillCatSoft(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المهارات الشخصية" else "Soft Skills"
-    }
-
-    // Projects
-    @Composable
-    fun projWeightWatchers(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تطبيق لتتبع الطعام والنشاط والوزن، يستخدمه ملايين الأشخاص حول العالم."
-        } else {
-            "Food, activity, and weight tracking used by millions worldwide."
-        }
-    }
-
-    @Composable
-    fun projSgsSuperApp(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "خدمة ذاتية للموظفين مدعومة بالذكاء الاصطناعي لصالح Saudi\u00A0Ground\u00A0Services."
-        } else {
-            "AI-enhanced employee self-service for Saudi Ground Services."
-        }
-    }
-
-    @Composable
-    fun projNewsShorts(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تطبيق أخبار مبني باستخدام Kotlin\u00A0Multiplatform، بتصفح عمودي وبنية offline-first."
-        } else {
-            "Kotlin Multiplatform news app with TikTok-style vertical browsing and offline-first architecture."
-        }
-    }
-
-    @Composable
-    fun projSmartMentor(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "منصة إرشاد تشمل محادثات فورية وجلسات فيديو وحجز المواعيد."
-        } else {
-            "Mentorship platform with real-time chat, video sessions, and session booking."
-        }
-    }
-
-    @Composable
-    fun projWeAttend(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "إدارة حضور لأكثر من 2,000 موظف في Telecom\u00A0Egypt."
-        } else {
-            "Attendance management for 2,000+ Telecom Egypt employees."
-        }
-    }
-
-    @Composable
-    fun projWeHr(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "بوابة خدمة ذاتية لطلبات الموارد البشرية وكشوف الرواتب."
-        } else {
-            "Employee self-service portal for HR requests and payslips."
-        }
-    }
-
-    @Composable
-    fun projInteractiveCv(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "سيرة تفاعلية واحدة عبر أربع منصات باستخدام Compose\u00A0Multiplatform، مع العربية ودعم RTL."
-        } else {
-            "One Compose Multiplatform CV across four platforms, with Arabic and RTL."
-        }
-    }
-
-    @Composable
-    fun projMysteryShopper(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "تقييمات منظمة للفروع مع جمع البيانات ومزامنتها دون اتصال."
-        } else {
-            "Structured branch evaluations with offline-first capture and sync."
-        }
-    }
-
-    @Composable
-    fun projDataCleansing(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "توثيق ميداني لكبائن الشبكات لفنيي Telecom\u00A0Egypt."
-        } else {
-            "Field documentation of network cabinets for Telecom Egypt technicians."
-        }
-    }
-
-    // Education
-    @Composable
-    fun eduDegree(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "بكالوريوس علوم الحاسب" else "Bachelor of Computer Science"
-    }
-
-    @Composable
-    fun eduUniversity(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "جامعة مصر للعلوم والتكنولوجيا" else "Misr University for Science and Technology"
-    }
-
-    @Composable
-    fun eduLocation(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مدينة السادس من أكتوبر، مصر" else "6th of October City, Egypt"
-    }
-
-    @Composable
-    fun eduGrade(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "جيد جداً" else "Very Good"
-    }
-
-    // Navigation
-    @Composable
-    fun navAbout(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "نبذة" else "About"
-    }
-
-    @Composable
-    fun navExperience(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الخبرة" else "Experience"
-    }
-
-    @Composable
-    fun navSkills(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المهارات" else "Skills"
-    }
-
-    @Composable
-    fun navProjects(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المشاريع" else "Projects"
-    }
-
-    @Composable
-    fun navEducation(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "التعليم" else "Education"
-    }
-
-    // Settings
-    @Composable
-    fun settings(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الإعدادات" else "Settings"
-    }
-
-    @Composable
-    fun theme(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المظهر" else "Theme"
-    }
-
-    @Composable
-    fun language(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "اللغة" else "Language"
-    }
-
-    @Composable
-    fun themeLight(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "فاتح" else "Light"
-    }
-
-    @Composable
-    fun themeDark(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "داكن" else "Dark"
-    }
-
-    // Job Types
-    @Composable
-    fun jobFullTime(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "دوام كامل" else "Full-time"
-    }
-
-    @Composable
-    fun jobPartTime(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "دوام جزئي" else "Part-time"
-    }
-
-    @Composable
-    fun jobIntern(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "متدرب" else "Intern"
-    }
-
-    @Composable
-    fun jobContract(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "عقد" else "Contract"
-    }
-
-    @Composable
-    fun jobFreelance(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "عمل حر" else "Freelance"
-    }
-
-    // Project Labels
-    @Composable
-    fun featured(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مميز" else "Featured"
-    }
-
-    @Composable
-    fun featuredProjects(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مشاريع مميزة" else "Featured projects"
-    }
-
-    @Composable
-    fun destinationPlayStore(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "Google Play" else "Google Play"
-    }
-
-    @Composable
-    fun destinationGithub(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "GitHub" else "GitHub"
-    }
-
-    @Composable
-    fun destinationInternal(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مشروع داخلي" else "Internal"
-    }
-
-    @Composable
-    fun internalProject(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "مشروع داخلي" else "Internal Project"
-    }
-
-    // Section Titles
-    @Composable
-    fun sectionSkills(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المهارات" else "Skills"
-    }
-
-    @Composable
-    fun sectionExperience(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الخبرة العملية" else "Experience"
-    }
-
-    @Composable
-    fun sectionEducation(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "التعليم" else "Education"
-    }
-
-    @Composable
-    fun sectionCertificates(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "الشهادات" else "Certificates"
-    }
-
-    @Composable
-    fun sectionProjects(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "المشاريع" else "Projects"
-    }
-
-    @Composable
-    fun sectionLanguages(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "اللغات" else "Languages"
-    }
-
-    // Education Labels
-    @Composable
-    fun gpaLabel(gpa: String): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "المعدل التراكمي: $gpa"
-        } else {
-            "GPA: $gpa"
-        }
-    }
-
-    @Composable
-    fun gradeLabel(grade: String): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) {
-            "التقدير: $grade"
-        } else {
-            "Grade: $grade"
-        }
-    }
-
-    // Common Labels
-    @Composable
-    fun present(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "حتى الآن" else "Present"
-    }
-
-    // Social Links
-    @Composable
-    fun linkedIn(): String = "LinkedIn"
-
-    @Composable
-    fun github(): String = "GitHub"
-
-    @Composable
-    fun email(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "البريد الإلكتروني" else "Email"
-    }
-
-    @Composable
-    fun callLabel(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "اتصال" else "Call"
-    }
-
-    // Skill Levels
-    @Composable
-    fun skillExpert(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "خبير" else "Expert"
-    }
-
-    @Composable
-    fun skillAdvanced(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "متقدم" else "Advanced"
-    }
-
-    @Composable
-    fun skillIntermediate(): String {
-        val settingsManager = LocalSettingsManager.current
-        return if (settingsManager.currentLanguage == AppLanguage.ARABIC) "متوسط" else "Intermediate"
-    }
+    // Latin runs inside Arabic text are wrapped in bidi isolates, so neutral characters
+    // such as "+" or "/" stay with the Latin run they belong to ("10M+", "MVVM/MVI"),
+    // and joined with no-break spaces so a name like "Jetpack Compose" never splits.
+    private val latinRun: Regex = Regex("[A-Za-z0-9][A-Za-z0-9 ._+/&★:#%'()-]*[A-Za-z0-9+★%)]|[A-Za-z0-9]")
+
+    fun isolateLatin(text: String): String =
+        latinRun.replace(text) { "\u2066${it.value.replace(' ', '\u00A0')}\u2069" }
+
+    @Composable
+    private fun t(en: String, ar: String): String =
+        if (LocalSettingsManager.current.isArabic()) isolateLatin(ar) else en
+
+    // Navigation and settings
+    @Composable fun navWork(): String = t("Work", "الأعمال")
+    @Composable fun navExperience(): String = t("Experience", "الخبرة")
+    @Composable fun navSkills(): String = t("Skills", "المهارات")
+    @Composable fun navAbout(): String = t("About", "نبذة")
+    @Composable fun settings(): String = t("Settings", "الإعدادات")
+    @Composable fun theme(): String = t("Theme", "المظهر")
+    @Composable fun themeLight(): String = t("Light", "فاتح")
+    @Composable fun themeDark(): String = t("Dark", "داكن")
+    @Composable fun language(): String = t("Language", "اللغة")
+    @Composable fun back(): String = t("Back", "رجوع")
+
+    // Work
+    @Composable fun roleLine(): String =
+        t("Senior Mobile Engineer · Android · iOS · KMP", "مهندس برمجيات أول لتطبيقات الجوال · Android · iOS · KMP")
+    @Composable fun headline(): String =
+        t("I build production-ready mobile apps.", "أبني تطبيقات جوال بأداء يعتمد عليه.")
+    @Composable fun promise(): String = t(
+        "I take apps from architecture to store release for teams in the US, UAE and Egypt.",
+        "أتولى تطوير التطبيقات من تصميم بنيتها حتى نشرها على المتاجر، لفرق في الولايات المتحدة والإمارات ومصر."
+    )
+    @Composable fun ctaEmail(): String = t("Email me", "راسلني")
+    @Composable fun ctaViewCv(): String = t("View CV", "عرض السيرة الذاتية")
+    @Composable fun location(): String = t("Cairo, Egypt", "القاهرة، مصر")
+    @Composable fun proofYearsLabel(): String = t("Years of experience", "سنوات خبرة")
+    @Composable fun proofAppsLabel(): String = t("Apps shipped", "تطبيقات أطلقتها")
+    @Composable fun sectionMyProducts(): String = t("My products", "منتجاتي")
+    @Composable fun sectionMyProductsLede(): String =
+        t("I built these apps with Kotlin Multiplatform.", "طوّرت هذه التطبيقات باستخدام Kotlin Multiplatform.")
+    @Composable fun sectionTeamWork(): String = t("Built with teams", "أعمال ضمن فرق")
+    @Composable fun sectionTeamWorkLede(): String = t("Android apps I helped build.", "تطبيقات Android شاركت في تطويرها.")
+    @Composable fun labelGooglePlay(): String = t("Google Play", "Google Play")
+    @Composable fun labelInternal(): String = t("Internal", "داخلي")
+    @Composable fun labelComingSoon(): String = t("Coming soon", "قريبًا")
+    @Composable fun watch(duration: String): String = t("Watch · $duration", "شاهد · $duration")
+
+    @Composable fun projWeightWatchers(): String = t(
+        "Millions of people worldwide use WeightWatchers to track food, activity and weight.",
+        "يتابع ملايين الأشخاص حول العالم طعامهم ونشاطهم ووزنهم عبر WeightWatchers."
+    )
+    @Composable fun projSgs(): String = t(
+        "Thousands of Saudi Ground Services employees can access self-service tools with help from a chat assistant.",
+        "يستطيع آلاف الموظفين في Saudi Ground Services استخدام الخدمات الذاتية بمساعدة المحادثة الذكية."
+    )
+    @Composable fun projSmartMentor(): String = t(
+        "Book a mentoring session, meet by video or chat in real time.",
+        "احجز جلسة إرشاد، أو تواصل مع مرشدك بالفيديو أو بالمحادثة الفورية."
+    )
+    @Composable fun projWeAttend(): String = t(
+        "Tracks attendance for 2,000+ Telecom Egypt employees.",
+        "يتابع حضور 2,000 موظف على الأقل في Telecom Egypt."
+    )
+    @Composable fun projWeHr(): String = t(
+        "Employees can submit HR requests and view their payslips.",
+        "يقدّم الموظفون طلباتهم للموارد البشرية ويطّلعون على كشوف رواتبهم."
+    )
+    @Composable fun projMysteryShopper(): String = t(
+        "Record branch visits and save evaluation answers offline.",
+        "سجّل زيارات الفروع واحفظ إجابات التقييم دون اتصال."
+    )
+    @Composable fun projDataCleansing(): String = t(
+        "Telecom Egypt technicians scan and document network cabinets and boxes in the field.",
+        "يمسح فنّيو Telecom Egypt كبائن الشبكة وصناديقها ضوئيًا ويوثّقونها في الموقع."
+    )
+
+    // Product story
+    @Composable fun storyWatchInBrowser(duration: String): String =
+        t("Watch in browser · $duration", "شاهد في المتصفح · $duration")
+    @Composable fun storyEnablesHeading(): String = t("What it enables", "ما الذي يتيحه التطبيق؟")
+    @Composable fun storyHowBuiltHeading(): String = t("How I built it", "كيف طوّرت التطبيق")
+    @Composable fun storyStackHeading(): String = t("Stack", "التقنيات")
+    @Composable fun storyViewOnPlay(): String = t("Open Google Play", "فتح Google Play")
+    @Composable fun storyComingSoon(): String = t("Store release coming soon", "قريبًا على المتجر")
+    @Composable fun storyContactTitle(): String = t("What are you building?", "ما التطبيق الذي تعمل عليه؟")
+
+    // Experience and education
+    @Composable fun sectionExperience(): String = t("Experience", "الخبرة العملية")
+    @Composable fun present(): String = t("Present", "حتى الآن")
+    @Composable fun jobFullTime(): String = t("Full-time", "دوام كامل")
+    @Composable fun jobPartTime(): String = t("Part-time", "دوام جزئي")
+    @Composable fun jobContract(): String = t("Contract", "تعاقد")
+    @Composable fun jobIntern(): String = t("Internship", "تدريب")
+    @Composable fun showMore(count: Int): String = t("Show $count more", "عرض $count أخرى")
+    @Composable fun showLess(): String = t("Show less", "عرض أقل")
+
+    @Composable fun exp0Title(): String = t("Senior Mobile Engineer (Android & iOS)", "مهندس برمجيات أول لتطبيقات Android وiOS")
+    @Composable fun exp0Resp1(): String = t(
+        "I ship Android features with Kotlin and Jetpack Compose, and iOS features with Swift and SwiftUI.",
+        "أطوّر ميزات Android باستخدام Kotlin وJetpack Compose، وميزات iOS باستخدام Swift وSwiftUI، وأتابعها حتى الإصدار."
+    )
+    @Composable fun exp0Resp2(): String = t(
+        "After 6 years on Android, I took on native iOS development. I now own features through release on both platforms.",
+        "بعد 6 سنوات في تطوير تطبيقات Android، بدأت تطوير تطبيقات iOS الأصلية. أتولى الآن تطوير الميزات حتى إصدارها على المنصتين."
+    )
+    @Composable fun exp0Resp3(): String = t(
+        "I use Clean Architecture and MVVM/MVI to keep the architecture consistent across both codebases.",
+        "أستخدم Clean Architecture وMVVM/MVI للحفاظ على بنية متسقة في شيفرة التطبيقين."
+    )
+    @Composable fun exp0Resp4(): String = t(
+        "I use Claude Code daily with MCP servers, custom skills and agent workflows.",
+        "أستخدم Claude Code يوميًا مع خوادم MCP ومهارات مخصّصة ومسارات عمل للوكلاء البرمجيين."
+    )
+    @Composable fun seniorAndroid(): String = t("Senior Android Engineer", "مهندس Android أول")
+    @Composable fun exp1Location(): String = t("Remote · New York, USA", "عن بُعد · نيويورك، الولايات المتحدة")
+    @Composable fun exp1Resp1(): String = t(
+        "I built and maintained the official WeightWatchers app for millions of people worldwide. It had 10M+ downloads and a 4.5★ rating on Google Play.",
+        "طوّرت تطبيق WeightWatchers الرسمي وتولّيت صيانته لملايين المستخدمين حول العالم. بلغ عدد تنزيلاته 10M+ وكان تقييمه 4.5★ على Google Play."
+    )
+    @Composable fun exp1Resp2(): String = t(
+        "I shipped new features and screens for food and activity tracking with Kotlin and Jetpack Compose.",
+        "أطلقت ميزات وشاشات جديدة لتتبّع الطعام والنشاط باستخدام Kotlin وJetpack Compose."
+    )
+    @Composable fun exp1Resp3(): String = t(
+        "I worked with product, design and backend teams so food and activity tracking could handle more users.",
+        "عملت مع فرق المنتج والتصميم والخدمات الخلفية حتى يستوعب تتبّع الطعام والنشاط عددًا أكبر من المستخدمين."
+    )
+    @Composable fun exp1Resp4(): String = t(
+        "I worked with Clean Architecture and MVI/MVVM. The unit and UI tests I added helped bring down the crash rate.",
+        "عملت باستخدام Clean Architecture وMVI/MVVM. وساعدت اختبارات الوحدات والواجهات التي أضفتها في خفض معدل الأعطال."
+    )
+    @Composable fun exp2Location(): String = t("Remote · Dubai, UAE", "عن بُعد · دبي، الإمارات")
+    @Composable fun exp2Resp1(): String = t(
+        "I designed the architecture for SGS Super App and added conversational AI through the Labiba SDK.",
+        "صمّمت بنية SGS Super App وأضفت ميزات المحادثة بالذكاء الاصطناعي باستخدام Labiba SDK."
+    )
+    @Composable fun exp2Resp2(): String = t(
+        "I led performance improvements and third-party SDK integrations across several Android apps.",
+        "قدت العمل على تحسين الأداء ودمج حزم تطوير خارجية في عدة تطبيقات Android."
+    )
+    @Composable fun exp2Resp3(): String = t(
+        "I used multi-module Clean Architecture with Kotlin Flow, reducing repeat bugs by 25%.",
+        "استخدمت Clean Architecture متعددة الوحدات مع Kotlin Flow، فانخفض تكرار الأخطاء بنسبة 25%."
+    )
+    @Composable fun smartVillage(): String = t("Smart Village, Egypt", "القرية الذكية، مصر")
+    @Composable fun exp3Resp1(): String = t(
+        "I led development of 5+ internal Android apps for 2,000+ employees in field operations and HR.",
+        "قدت تطوير 5 تطبيقات Android داخلية على الأقل، تخدم 2,000 موظف على الأقل في العمليات الميدانية والموارد البشرية."
+    )
+    @Composable fun exp3Resp2(): String = t(
+        "I worked with product, backend and QA. We completed at least 95% of the planned work each sprint.",
+        "عملت مع فرق المنتج والخدمات الخلفية وضمان الجودة. أنجزنا ما لا يقل عن 95% من العمل المخطط له في كل دورة تطوير."
+    )
+    @Composable fun exp3Resp3(): String = t(
+        "I split the apps into modules using Clean Architecture. We delivered features 30% faster.",
+        "قسّمت التطبيقات إلى وحدات باستخدام Clean Architecture، فأصبح تسليم الميزات أسرع بنسبة 30%."
+    )
+    @Composable fun exp3Resp4(): String = t(
+        "I used Claude Code to increase test coverage, cutting manual testing effort by 25%.",
+        "استخدمت Claude Code لزيادة تغطية الاختبارات، فانخفض الجهد اللازم للاختبار اليدوي بنسبة 25%."
+    )
+    @Composable fun exp4Title(): String = t("Android Engineer", "مهندس Android")
+    @Composable fun exp4Location(): String = t("Nasr City, Egypt", "مدينة نصر، مصر")
+    @Composable fun exp4Resp1(): String =
+        t("I took 3+ Android apps from concept to production.", "طوّرت 3 تطبيقات Android على الأقل من الفكرة حتى الإطلاق.")
+    @Composable fun exp4Resp2(): String = t(
+        "I owned Smart Sales from development through release. I fixed critical bugs and improved user satisfaction.",
+        "تولّيت تطوير Smart Sales حتى إصداره، وعالجت أخطاء حرجة وحسّنت رضا المستخدمين."
+    )
+    @Composable fun exp4Resp3(): String = t(
+        "I connected the apps to SAP through C# WCF so data stayed in sync across platforms in real time.",
+        "ربطت التطبيقات بأنظمة SAP عبر C# WCF لمزامنة البيانات لحظيًا بين المنصات."
+    )
+    @Composable fun exp5Title(): String = t("Android Developer Intern", "مطوّر Android متدرّب")
+    @Composable fun exp5Resp1(): String = t("I built 3 Android apps during the internship.", "طوّرت 3 تطبيقات Android خلال التدريب.")
+    @Composable fun exp5Resp2(): String = t(
+        "I developed WE Home (My WE) with Java, the Android SDK and Retrofit 2, following Material Design guidelines.",
+        "طوّرت WE Home (My WE) باستخدام Java وAndroid SDK وRetrofit 2، وطبّقت إرشادات Material Design."
+    )
+    @Composable fun exp5Resp3(): String = t(
+        "I rebuilt 3AL-MASHY with Java, SQLite, ListView and Google Maps.",
+        "أعدت تطوير 3AL-MASHY باستخدام Java وSQLite وListView وGoogle Maps."
+    )
+    @Composable fun exp5Resp4(): String = t(
+        "I worked with REST APIs and Google services, including Google Maps and Firebase.",
+        "استخدمت واجهات REST وخدمات Google، ومنها Google Maps وFirebase."
+    )
+    @Composable fun sectionEducation(): String = t("Education", "التعليم")
+    @Composable fun eduDegree(): String = t("Bachelor of Computer Science", "بكالوريوس علوم الحاسب")
+    @Composable fun eduUniversity(): String = t("Misr University for Science and Technology", "جامعة مصر للعلوم والتكنولوجيا")
+    @Composable fun eduLocation(): String = t("6th of October City, Egypt", "مدينة السادس من أكتوبر، مصر")
+    @Composable fun gpaLabel(gpa: String): String = t("GPA $gpa · Very Good", "المعدل التراكمي $gpa · جيد جدًا")
+    @Composable fun sectionCertificates(): String = t("Certificates", "الشهادات")
+    @Composable fun certFilterAll(): String = t("All", "الكل")
+    @Composable fun certFilterOther(): String = t("Other", "أخرى")
+    @Composable fun certIssued(date: String): String = t("Issued $date", "صدرت في $date")
+    @Composable fun certVerify(): String = t("Verify credential", "التحقق من الشهادة")
+    @Composable fun certClose(): String = t("Close", "إغلاق")
+
+    // Skills
+    @Composable fun sectionSkills(): String = t("Skills", "المهارات")
+    @Composable fun sectionSkillsLede(): String =
+        t("The tools and practices I use day to day.", "الأدوات والممارسات التي أستخدمها يوميًا.")
+    @Composable fun skillMostUsed(): String = t("What I use most", "الأكثر استخدامًا")
+    @Composable fun skillMobile(): String = t("Mobile platforms", "منصات الجوال")
+    @Composable fun skillMobileBody(): String = t("I build native apps and shared interfaces.", "أطوّر تطبيقات أصلية وواجهات مشتركة.")
+    @Composable fun skillArchitecture(): String = t("Architecture", "البنية المعمارية")
+    @Composable fun skillArchitectureBody(): String = t("I keep features in separate modules.", "أفصل الميزات في وحدات مستقلة.")
+    @Composable fun skillQuality(): String = t("Quality and delivery", "الجودة والتسليم")
+    @Composable fun skillQualityBody(): String = t("I test changes before they ship.", "أختبر التغييرات قبل إصدارها.")
+    @Composable fun skillIntegrations(): String = t("Integrations", "التكاملات")
+    @Composable fun skillIntegrationsBody(): String =
+        t("I connect apps to the services they use.", "أربط التطبيقات بالخدمات التي تحتاج إليها.")
+    @Composable fun chipMultiModule(): String = t("Multi-module systems", "أنظمة متعددة الوحدات")
+    @Composable fun chipDi(): String = t("Dependency injection", "حقن الاعتماديات")
+    @Composable fun chipUnitTesting(): String = t("Unit testing", "اختبارات الوحدات")
+    @Composable fun chipUiTesting(): String = t("UI testing", "اختبارات الواجهات")
+    @Composable fun chipPerformance(): String = t("Performance tuning", "تحسين الأداء")
+    @Composable fun chipCodeReview(): String = t("Code review", "مراجعة الشيفرة")
+    @Composable fun chipMentoring(): String = t("Mentoring", "الإرشاد التقني")
+    @Composable fun chipOffline(): String = t("Offline-first data", "بيانات تعمل دون اتصال")
+    @Composable fun chipPush(): String = t("Push notifications", "إشعارات فورية")
+    @Composable fun chipAiSdks(): String = t("AI SDKs", "حزم تطوير الذكاء الاصطناعي")
+
+    // About
+    @Composable fun contactTitle(): String = t("Hiring for a senior mobile role?", "هل تبحث عن مهندس أول لتطبيقات الجوال؟")
+    @Composable fun contactBody(): String = t(
+        "I'm open to senior Android, iOS and KMP roles, remote or in Egypt and the UAE. I also take on selected freelance projects.",
+        "أبحث عن فرص لمهندس أول في Android أو iOS أو KMP، عن بُعد أو في مصر أو الإمارات. وأعمل أيضًا على مشاريع مستقلة مختارة."
+    )
+    @Composable fun ctaCopyEmail(): String = t("Copy email", "نسخ البريد")
+    @Composable fun emailCopied(): String = t("Email address copied", "تم نسخ عنوان البريد")
+    @Composable fun aboutHeading(): String = t("How I work with teams", "كيف أعمل مع الفرق")
+    @Composable fun aboutBody(): String = t(
+        "I work with product, design, backend and QA from the first requirements through release. I've built consumer apps used by millions, internal tools for employees and Kotlin code shared across platforms.",
+        "أعمل مع فرق المنتج والتصميم والخدمات الخلفية وضمان الجودة، من تحديد المتطلبات حتى الإصدار. طوّرت تطبيقات يستخدمها الملايين، وأدوات داخلية للموظفين، وشيفرة Kotlin مشتركة بين المنصات."
+    )
+    @Composable fun processHeading(): String = t("From handoff to launch", "من المتطلبات إلى الإطلاق")
+    @Composable fun processLede(): String =
+        t("How I take a product from your designs to the store.", "كيف أنقل المنتج من تصميماتك إلى المتجر.")
+    @Composable fun processStep1Title(): String = t("Share the product", "شاركني تفاصيل المنتج")
+    @Composable fun processStep1Body(): String = t(
+        "Tell me who the app is for and what it needs to do. Share your requirements, Figma designs and APIs.",
+        "أخبرني بمن سيستخدم التطبيق وما يحتاج إليه، وشاركني المتطلبات وتصميمات Figma وواجهات API."
+    )
+    @Composable fun processStep2Title(): String = t("Build the app", "تطوير التطبيق")
+    @Composable fun processStep2Body(): String = t(
+        "I choose the architecture with security and growth in mind, then build the features and show you what's ready to try.",
+        "أراعي أمان التطبيق ونمو عدد مستخدميه عند اختيار بنيته، ثم أطوّر الميزات وأعرض عليك ما أصبح جاهزًا للتجربة."
+    )
+    @Composable fun processStep3Title(): String = t("Prepare to ship", "التجهيز للإطلاق")
+    @Composable fun processStep3Body(): String = t(
+        "I test the app, check its performance and prepare the store release before handing it over to your team.",
+        "أختبر التطبيق وأراجع أداءه وأجهّزه للنشر على المتجر، ثم أسلّمه لفريقك."
+    )
+    @Composable fun sectionLanguages(): String = t("Languages", "اللغات")
+    @Composable fun langArabic(): String = t("Arabic", "العربية")
+    @Composable fun langEnglish(): String = t("English", "الإنجليزية")
+    @Composable fun levelNative(): String = t("Native", "اللغة الأم")
+    @Composable fun levelProfessional(): String = t("Professional", "مستوى مهني")
 }

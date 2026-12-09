@@ -1,6 +1,8 @@
 package com.mif.mahmoudcv.presentation.navigation
 
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -28,6 +30,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
+import org.jetbrains.compose.resources.painterResource
 import com.mif.mahmoudcv.theme.AppColors
 import com.mif.mahmoudcv.util.AppPlatform
 import com.mif.mahmoudcv.util.currentPlatform
@@ -58,17 +61,17 @@ private fun MaterialBottomBar(
         contentColor = MaterialTheme.colorScheme.onSurface,
         windowInsets = WindowInsets.navigationBars
     ) {
-        Screen.bottomNavItems.forEach { screen ->
+        Screen.entries.forEach { screen ->
             val selected = currentRoute == screen.route
-            val localizedTitle = screen.getLocalizedTitle()
+            val localizedTitle = screen.title()
 
             NavigationBarItem(
                 selected = selected,
                 onClick = { navController.select(screen, selected) },
                 icon = {
                     Icon(
-                        imageVector = if (selected) screen.selectedIcon else screen.unselectedIcon,
-                        contentDescription = localizedTitle
+                        painter = painterResource(if (selected) screen.selectedIcon else screen.icon),
+                        contentDescription = null
                     )
                 },
                 label = {
@@ -106,22 +109,23 @@ private fun IosTabBar(
         Column(modifier = Modifier.navigationBarsPadding()) {
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             Row(modifier = Modifier.fillMaxWidth()) {
-                Screen.bottomNavItems.forEach { screen ->
+                Screen.entries.forEach { screen ->
                     val selected = currentRoute == screen.route
-                    val localizedTitle = screen.getLocalizedTitle()
+                    val localizedTitle = screen.title()
                     val color = if (selected) AppColors.signal
                     else MaterialTheme.colorScheme.onSurfaceVariant
 
                     Column(
                         modifier = Modifier
                             .weight(1f)
-                            .clickable { navController.select(screen, selected) }
+                            .selectable(selected = selected, role = Role.Tab) { navController.select(screen, selected) }
+                            .heightIn(min = 56.dp)
                             .padding(vertical = 8.dp),
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Icon(
-                            imageVector = if (selected) screen.selectedIcon else screen.unselectedIcon,
-                            contentDescription = localizedTitle,
+                            painter = painterResource(if (selected) screen.selectedIcon else screen.icon),
+                            contentDescription = null,
                             tint = color,
                             modifier = Modifier.size(21.dp)
                         )
@@ -160,16 +164,16 @@ fun AppNavigationRail(
             )
         }
     ) {
-        Screen.bottomNavItems.forEach { screen ->
+        Screen.entries.forEach { screen ->
             val selected = currentRoute == screen.route
-            val localizedTitle = screen.getLocalizedTitle()
+            val localizedTitle = screen.title()
             NavigationRailItem(
                 selected = selected,
                 onClick = { navController.select(screen, selected) },
                 icon = {
                     Icon(
-                        imageVector = if (selected) screen.selectedIcon else screen.unselectedIcon,
-                        contentDescription = localizedTitle
+                        painter = painterResource(if (selected) screen.selectedIcon else screen.icon),
+                        contentDescription = null
                     )
                 },
                 label = { Text(localizedTitle, maxLines = 1) }

@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.MahmoudIbrahimCV" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.MahmoudIbrahimCV" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowBackground">@color/light_background</item>
+        <!-- Same colour as the splash and the app's default dark theme, so no flash between them. -->
+        <item name="android:windowBackground">@color/splash_background</item>
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
         <item name="android:enforceNavigationBarContrast">false</item>
         <item name="android:enforceStatusBarContrast">false</item>
     </style>
-    
-    <!-- Splash Screen Theme - Optimized for fast display -->
+
+    <!-- System splash: the MK badge on the dark canvas, shown only until the first frame. -->
     <style name="Theme.MahmoudIbrahimCV.Splash" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/light_background</item>
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
-        <!-- Removed icon background color for faster rendering -->
         <item name="postSplashScreenTheme">@style/Theme.MahmoudIbrahimCV</item>
-        <!-- Keep splash visible only until app is ready -->
-        <item name="windowSplashScreenAnimationDuration">0</item>
     </style>
 </resources>

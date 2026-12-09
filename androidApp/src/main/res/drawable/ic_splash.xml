@@ -1,22 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    
-    <!-- Shared product-blue mark -->
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
     <path
         android:fillColor="#155EEF"
-        android:pathData="M54,54 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0" />
-    
-    <!-- M Letter - White -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M34,38 L34,70 L40,70 L40,48 L48,60 L54,60 L62,48 L62,70 L68,70 L68,38 L62,38 L51,54 L40,38 Z" />
-    
-    <!-- Signature dot -->
-    <path
-        android:fillColor="#84ADFF"
-        android:pathData="M74,66 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+        android:pathData="M103.5,76.5 H184.5 A27,27 0 0,1 211.5,103.5 V184.5 A27,27 0 0,1 184.5,211.5 H103.5 A27,27 0 0,1 76.5,184.5 V103.5 A27,27 0 0,1 103.5,76.5 Z"/>
+    <group
+        android:name="m_group"
+        android:pivotX="125.397"
+        android:pivotY="144.297">
+        <path
+            android:name="m"
+            android:fillColor="#FFFFFF"
+            android:pathData="M93.726,170.379 L93.726,118.215 L108.63,118.215 L125.397,142.434 L142.164,118.215 L157.068,118.215 L157.068,170.379 L142.164,170.379 L142.164,140.571 L125.397,164.79 L108.63,140.571 L108.63,170.379 L93.726,170.379 Z"/>
+    </group>
+    <group
+        android:name="k_group"
+        android:pivotX="171.972"
+        android:pivotY="144.297">
+        <path
+            android:name="k"
+            android:fillColor="#FFFFFF"
+            android:pathData="M145.89,118.215 L160.794,118.215 L160.794,136.845 L179.424,118.215 L198.054,118.215 L171.972,144.297 L198.054,170.379 L177.561,170.379 L160.794,153.612 L160.794,170.379 L145.89,170.379 L145.89,118.215 Z"/>
+    </group>
 </vector>

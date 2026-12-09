@@ -1,20 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    
-    <!-- M Letter for Mahmoud -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M34,38 L34,70 L40,70 L40,48 L48,60 L54,60 L62,48 L62,70 L68,70 L68,38 L62,38 L51,54 L40,38 Z" />
-    
-    <!-- Signature product-blue dot -->
+        android:pathData="M27.75,67.125 L27.75,40.875 L35.25,40.875 L43.6875,53.0625 L52.125,40.875 L59.625,40.875 L59.625,67.125 L52.125,67.125 L52.125,52.125 L43.6875,64.3125 L35.25,52.125 L35.25,67.125 L27.75,67.125 Z"/>
     <path
-        android:fillColor="#84ADFF"
-        android:pathData="M74,66 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40.875 L61.5,40.875 L61.5,50.25 L70.875,40.875 L80.25,40.875 L67.125,54 L80.25,67.125 L69.9375,67.125 L61.5,58.6875 L61.5,67.125 L54,67.125 L54,40.875 Z"/>
 </vector>
-
-
-
